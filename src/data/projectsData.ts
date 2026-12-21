@@ -2,6 +2,14 @@ const projectsData = (language: string) => {
   if (language === 'es') {
     return [
       {
+        projectImage: '/images/proyectoRepolis.jpeg',
+        projectTitle: "Repolis",
+        projectDescription: "Visualizá cualquier repo público de GitHub como una ciudad 3D: carpetas como barrios y archivos como edificios, con altura según tamaño y color según actividad. La ciudad se arma en vivo por streaming. Next.js + Three.js + Prisma.",
+        githubUrl: 'https://github.com/santimontironi/repolis-city',
+        githubIcon: "https://img.icons8.com/?size=100&id=12599&format=png&color=ffffff",
+        deployUrl: 'https://repolis-city.vercel.app/'
+      },
+      {
         projectImage: '/images/proyectoGarsonicV2.png',
         projectTitle: "Garsonic V2",
         projectDescription: "Versión mejorada de Garsonic, plataforma musical estilo Spotify con roles de Artista y Usuario. Nueva UI y UX, gestión de canciones, playlists y reproductor, con backend desarrollado en NestJS.",
