@@ -49,7 +49,7 @@ export type ProjectCardProps = {
     projectDescription: string;
     githubUrl: string;
     githubIcon: string;
-    deployUrl: string;
+    deployUrl?: string;
     language: string;
     videoURL?: string;
 }

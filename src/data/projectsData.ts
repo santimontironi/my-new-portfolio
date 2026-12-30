@@ -10,6 +10,13 @@ const projectsData = (language: string) => {
         deployUrl: 'https://repolis-city.vercel.app/'
       },
       {
+        projectImage: '/images/proyectoSago.png',
+        projectTitle: "Sago - Mi Lenguaje de Programación",
+        projectDescription: "Lenguaje de programación propio para principiantes: sintaxis simple, tipos desde el principio y errores que explican cómo arreglarlos. Hecho desde cero en TypeScript, con consola interactiva, paquete en npm y extensión para VS Code.",
+        githubUrl: 'https://github.com/santimontironi/sago-my-language-programming',
+        githubIcon: "https://img.icons8.com/?size=100&id=12599&format=png&color=ffffff"
+      },
+      {
         projectImage: '/images/proyectoGarsonicV2.png',
         projectTitle: "Garsonic V2",
         projectDescription: "Versión mejorada de Garsonic, plataforma musical estilo Spotify con roles de Artista y Usuario. Nueva UI y UX, gestión de canciones, playlists y reproductor, con backend desarrollado en NestJS.",
@@ -126,6 +133,21 @@ const projectsData = (language: string) => {
 
   } else {
     return [
+      {
+        projectImage: '/images/proyectoRepolis.jpeg',
+        projectTitle: "Repolis",
+        projectDescription: "Visualize any public GitHub repo as a 3D city: folders as neighborhoods and files as buildings, with height based on size and color based on activity. The city is built live via streaming. Next.js + Three.js + Prisma.",
+        githubUrl: 'https://github.com/santimontironi/repolis-city',
+        githubIcon: "https://img.icons8.com/?size=100&id=12599&format=png&color=ffffff",
+        deployUrl: 'https://repolis-city.vercel.app/'
+      },
+      {
+        projectImage: '/images/proyectoSago.png',
+        projectTitle: "Sago - My Programming Language",
+        projectDescription: "My own programming language for beginners: simple syntax, types from the start and errors that explain how to fix them. Built from scratch in TypeScript, with an interactive console, npm package and VS Code extension.",
+        githubUrl: 'https://github.com/santimontironi/sago-my-language-programming',
+        githubIcon: "https://img.icons8.com/?size=100&id=12599&format=png&color=ffffff"
+      },
       {
         projectImage: '/images/proyectoGarsonicV2.png',
         projectTitle: "Garsonic V2",
